@@ -1,0 +1,294 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+body {
+    background: linear-gradient(135deg,#0f172a,#111827,#1e293b);
+    color: #e5e7eb;
+    min-height: 100vh;
+    overflow-x: hidden;
+    position: relative;
+    padding-top: 80px;
+    padding-bottom: 90px;
+}
+.circle {
+    position: absolute;
+    border-radius: 50%;
+    z-index: -1;
+    filter: blur(120px);
+}
+.circle1 {
+    width: 300px;
+    height: 300px;
+    background: #2563eb;
+    top: -100px;
+    left: -100px;
+}
+.circle2 {
+    width: 350px;
+    height: 350px;
+    background: #374151;
+    bottom: -120px;
+    right: -120px;
+}
+header {
+    width: 100%;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 1000;
+    padding: 12px 5%;
+    background:rgba(15, 23, 42, 0.85);
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+}
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: #f9fafb;
+    font-size: 20px;
+    font-weight: bold;
+}
+.logo-box {
+    width: 42px;
+    height: 42px;
+    border-radius: 12px;
+    background: linear-gradient(135deg,#2563eb,#3b82f6);
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 16px;
+    font-weight: bold;
+    box-shadow: 0 8px 18px rgba(37, 99, 235, 0.35);
+}
+.hero-section {
+    width: 90%;
+    margin: 50px auto 70px auto;
+    text-align: center;
+}
+.hero-section h1 {
+    font-size: 90px;
+    color: #f9fafb;
+    margin-bottom: 20px;
+    letter-spacing: 2px;
+}
+.hero-section p {
+    max-width: 700px;
+    margin: auto;
+    font-size: 20px;
+    line-height: 1.8;
+    color: #cbd5e1;
+}
+.search-section {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto 30px auto;
+}
+.search-box {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 20px;
+    background:rgba(255, 255, 255, 0.06);
+    border-radius: 20px;
+    backdrop-filter: blur(15px);
+    border:n1px solid rgba(255, 255, 255, 0.08);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
+.search-icon {
+    color: #60a5fa;
+    font-size: 20px;
+    font-weight: bold;
+}
+#searchInput {
+    width: 100%;
+    border: none;
+    outline: none;
+    background: transparent;
+    font-size: 16px;
+    color: #f9fafb;
+}
+#searchInput::placeholder {
+    color: #94a3b8;
+}
+.main-container {
+    width: 90%;
+    max-width: 1400px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: 380px 1fr;
+    gap: 35px;
+    align-items: start;
+}
+.form-section,
+.events-section {
+    background:rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    backdrop-filter: blur(18px);
+    border-radius: 26px;
+    padding: 30px;
+    box-shadow: 0 10px 35px rgba(0, 0, 0, 0.2);
+}
+.section-title {
+    margin-bottom: 25px;
+}
+.section-title h2 {
+    font-size: 30px;
+    color: #f9fafb;
+    margin-bottom: 8px;
+}
+.section-title p {
+    color: #94a3b8;
+}
+#warningMessage {
+    color: #f87171;
+    margin-bottom: 15px;
+    font-weight: bold;
+}
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+.input-group {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+.input-group label {
+    color: #e5e7eb;
+    font-weight: bold;
+}
+form input,
+form textarea {
+    padding: 18px;
+    border: none;
+    outline: none;
+    border-radius: 16px;
+    background:rgba(255, 255, 255, 0.06);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    font-size: 15px;
+    color: #f9fafb;
+    transition: 0.3s;
+}
+form input:focus,
+form textarea:focus {
+    border: 1px solid #3b82f6;
+    box-shadow: 0 0 15px rgba(59, 130, 246, 0.25);
+}
+form textarea {
+    resize: none;
+    height: 140px;
+}
+form textarea::placeholder,
+form input::placeholder {color: #94a3b8;}
+form button {
+    padding: 18px;
+    border: none;
+    border-radius: 18px;
+    background: linear-gradient(135deg,#2563eb,#3b82f6);
+    color: white;
+    font-size: 17px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+form button:hover {
+    transform:translateY(-4px);
+    box-shadow:0 15px 25px rgba(37, 99, 235, 0.35);
+}
+#eventList {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 25px;
+}
+.event-card {
+    position: relative;
+    overflow: hidden;
+    padding: 25px;
+    border-radius: 24px;
+    background:rgba(255, 255, 255, 0.05);
+    border:1px solid rgba(255, 255, 255, 0.08);
+    transition: 0.4s;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+.event-card::before {
+    content: "";
+    position: absolute;
+    width: 220px;
+    height: 220px;
+    background:rgba(59, 130, 246, 0.12);
+    border-radius: 50%;
+    top: -100px;
+    right: -100px;
+}
+.event-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 18px 30px rgba(0, 0, 0, 0.25);
+}
+.event-card h3 {
+    font-size: 24px;
+    color: #f9fafb;
+    margin-bottom: 14px;
+}
+.event-card p {
+    color: #cbd5e1;
+    line-height: 1.7;
+    margin-bottom: 12px;
+}
+.past-event {opacity: 0.7;}
+.delete-btn {
+    margin-top: 10px;
+    padding: 12px 18px;
+    border: none;
+    border-radius: 14px;
+    background: linear-gradient(135deg,#374151,#1f2937);
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+}
+.delete-btn:hover {
+    transform: scale(1.05);
+    background: linear-gradient(135deg,#ef4444,#dc2626);
+}
+footer {
+    width: 100%;
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    z-index: 1000;
+    text-align: center;
+    padding: 16px;
+    background:rgba(15, 23, 42, 0.9);
+    backdrop-filter: blur(12px);
+    border-top: 1px solid rgba(255, 255, 255, 0.06);
+    color: #94a3b8;
+}
+@media(max-width:1100px) {
+    .main-container {grid-template-columns: 1fr;}
+    .hero-section h1 {font-size: 70px;}
+}
+@media(max-width:768px) {
+    .hero-section {width: 95%;}
+    .hero-section h1 {font-size: 50px;}
+    .hero-section p {font-size: 16px;}
+    .main-container,
+    .search-section {width: 95%;}
+    .section-title h2 {font-size: 24px;}
+    .logo {font-size: 18px;}
+    .logo-box {
+        width: 40px;
+        height: 40px;
+        font-size: 15px;
+    }
+}
+@media(max-width:500px) {
+    .hero-section h1 {font-size: 38px;}
+    .search-box {padding: 16px;}
+    form button {font-size: 15px;}
+    .event-card {padding: 20px; }
+}

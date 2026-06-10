@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        
+        <title>Event Horizon</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <div class="circle circle1"></div>
+        <div class="circle circle2"></div>
+        
+        <header>
+            <div class="logo">
+                <div class="logo-box">EH</div>
+                <span>Event Horizon</span>
+            </div>
+        </header>
+        <section class="hero-section">
+            <h1>Event Horizon</h1>
+            <p>A modern platform to create,manage and organize events beautifully.</p>
+        </section>
+        <section class="search-section">
+            <div class="search-box">
+                <span class="search-icon"> ⌕ </span>
+                <input type="text" id="searchInput" placeholder="Search by event name or date">
+            </div>
+        </section>
+        <main class="main-container">
+            <section class="form-section">
+                <div class="section-title">
+                    <h2>Add New Event</h2>
+                    <p>Fill all details carefully</p>
+                </div>
+                <div id="warningMessage"></div>
+                <form id="eventForm">
+                    <div class="input-group">
+                        <label>Event Name</label>
+                        <input type="text" id="eventName" placeholder="Enter event name">
+                    </div>
+                    <div class="input-group">
+                        <label>Event Date</label>
+                        <input type="date" id="eventDate">
+                    </div>
+                    <div class="input-group">
+                        <label>Event Description</label>
+                        <textarea id="eventDescription" placeholder="Write event details"></textarea>
+                    </div>
+                    <button type="submit">Add Event</button>
+                </form>
+            </section>
+            <section class="events-section">
+                <div class="section-title">
+                    <h2>Upcoming Events</h2>
+                    <p>Browse all scheduled events</p>
+                </div>
+                <div id="eventList"></div>
+            </section>
+        </main>
+        <footer>
+            <p>Momina Faisal © 2026</p>
+        </footer>
+        <script src="script.js"></script>
+    </body>
+</html>
